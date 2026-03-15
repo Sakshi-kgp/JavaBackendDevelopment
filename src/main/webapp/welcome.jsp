@@ -7,7 +7,7 @@
 <title>Insert title here</title>
 </head>
 <body>
-//welcome
+//welcome to main page
 <h2>Welcome !Login Successful</h2>
 </body>
 </html>
