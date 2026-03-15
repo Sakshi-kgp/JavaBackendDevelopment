@@ -9,12 +9,12 @@ import javax.servlet.ServletException;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
-
+//login
 public class LoginServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
     protected void doPost(HttpServletRequest req,HttpServletResponse res) throws IOException, ServletException {
     	
-    	String user=req.getParameter("username");
+       	String user=req.getParameter("username");
     	String pass=req.getParameter("password");
     	
     	
